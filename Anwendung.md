@@ -1,0 +1,2 @@
+Der GDT-Tools Updater kann durch Aufruf der Programmdatei bzw. des App-Bundels gestartet jederzeit werden um einen Überblick über die derzeit installierten GDT-Tools-Versionen bzw. über zur Verfügung stehende Updates zu erhalten.
+<br />Alternativ kann der Updater direkt aus einem GDT-Tool gestartet werden, wenn durch die automatische Updateprüfung die Verfügbarkeit einer neuen Programmversion erkannt wurde.
