@@ -11,7 +11,7 @@ _Demnächst verfügbar_
 
 # 2. zip-Dateien entpacken
 ## Windows
-zip-Datei in einen beliebigen Ordner entpacken. Aus diesem Ordner heraus kann GDT-Tools Updater als ausführbare Datei "gdttoolsupdater" gestartet werden.
+zip-Datei in einen beliebigen Ordner entpacken. Aus diesem Ordner heraus kann GDT-Tools Updater als ausführbare Datei "gdttoolsupdater.exe" gestartet werden.
 <br/>**Ein Installationsprozess ist nicht erforderlich.**
 
 ## MacOS
