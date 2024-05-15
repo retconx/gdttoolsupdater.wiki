@@ -3,7 +3,7 @@
 
 # 1. Release-Download:
 ## Windows
-https://github.com/retconx/gerigdt/releases/download/v1.0.1/GDT-Tools Updater.zip
+"https://github.com/retconx/gerigdt/releases/download/v1.0.1/GDT-Tools Updater.zip"
 ## MacOS
 https://github.com/retconx/gerigdt/releases/download/v1.0.1/GDT-Tools Updater.app.zip
 ## Linux
