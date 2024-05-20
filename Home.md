@@ -1,6 +1,6 @@
 **Willkommen im GDT-Tools Updater Wiki**
 
-GDT-Tools Updater ist eine eigenständig plattformunabhängig lauffähige Software zur automatisierten Durchführung Updates der GDT-Tools GeriGDT, InrGDT, DosisGDT, SignoGDT und ScoreGDT.
+GDT-Tools Updater ist eine eigenständig plattformunabhängig lauffähige Software zur automatisierten Durchführung von Updates der GDT-Tools GeriGDT, InrGDT, DosisGDT, SignoGDT und ScoreGDT.
 
 <br />**Wichtiger Hinweis:**
 * GDT-Tools Updater läuft innerhalb seines Programmverzeichnisses, führt also nicht zu Veränderungen im Betriebssystem (kein Installationsprozess nötig). Dennoch wird keine Haftung für technische oder finanzielle Schäden übernommen, die durch möglicherweise unsachgemäße Nutzung entstehen sollten.
