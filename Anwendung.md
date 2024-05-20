@@ -1,6 +1,6 @@
 Sobald über die Update-Abfrage eines der GDT-Tools GeriGDT, InrGDT, DosisGDT, SignoGDT oder ScoreGDT eine aktuellere Version als die installierte auf GitHub gefunden wird, erscheint ein Dialogfenster, über das das GDT-Tool beendet und der GDT-Tools Updater geladen werden kann.
 
-_Beispiel ScoreGDT:_
+_Beispiel mit ScoreGDT:_
 
 ![updateVerfuegbar](https://github.com/retconx/gdttoolsupdater/assets/97043467/c88e1be1-8c78-4aab-8297-e09cfc3fdd85)
 
