@@ -3,11 +3,11 @@
 
 # 1. Release-Download:
 ## Windows
-https://github.com/retconx/gdttoolsupdater/releases/download/v1.0.1/GDT-ToolsUpdater.zip
+https://github.com/retconx/gdttoolsupdater/releases/download/v1.0.5/GdtToolsUpdater.zip
 ## MacOS
-https://github.com/retconx/gdttoolsupdater/releases/download/v1.0.1/GDT-ToolsUpdater.app.zip
+https://github.com/retconx/gdttoolsupdater/releases/download/v1.0.5/GdtToolsUpdater.app.zip
 ## Linux
-https://github.com/retconx/gdttoolsupdater/releases/download/v1.0.1/GDT-ToolsUpdater.tar.xz
+https://github.com/retconx/gdttoolsupdater/releases/download/v1.0.5/GdtToolsUpdater.tar.xz
 
 
 
