@@ -1,0 +1,1 @@
+Sowohl der Quellcode als auch die Release-Versionen werden kostenfrei angeboten.
