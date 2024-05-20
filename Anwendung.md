@@ -7,7 +7,7 @@ _Beispiel ScoreGDT_
 Voraussetzung für die Nutzung des Updaters ist, dass in den _Allgemeinen Einstellungen_ der GDT-Tools unter _Updates_ der Updater-Pfad (Pfad zur Programmdatei/zum App-Bundle des GDT-Tools Updaters: _gdttoolsupdater.exe_ (Windows), GdtToolsUpdater.app (MacOS) bzw. gdttoolsupdater (Linux)) eingetragen wird (siehe unter _Allgemeine Einstellungen_ im jeweiligen GDT-Tool Wiki).
 <br />Durch Verwendung des GDT-Tools Updaters wird der Update-Vorgang weitgehend automatisiert. Das manuelle Herunterladen und Entpacken der Zip-Datei sowie das Kopieren des entpackten Ordners in das Programmverzeichnis entfallen dadurch.
 
-Im Hauptfenster des Updaters werden die installierte sowie die verfügbare aktuellere Version angezeigt. Das Programmverzeichnis (das Verzeichnis, in dem sich die Programmdatei des jeweiligen GDT-Tools befindet) kann gegebenenfalls angepasst werden.
+Im Hauptfenster des Updaters werden die installierte sowie die verfügbare aktuellere Version angezeigt. Das Programmverzeichnis (das Verzeichnis, in dem sich die Programmdatei des jeweiligen GDT-Tools befindet) ist vor-ausgefüllt und kann gegebenenfalls angepasst werden.
 
 ![hauptfenster](https://github.com/retconx/gdttoolsupdater/assets/97043467/a34e98e6-c035-46f7-9174-6cd30e57f306)
 
