@@ -1,4 +1,4 @@
-Sobald über die Update-Abfrage eines der GDT-Tools GeriGDT, InrGDT, DosisGDT, SignoGDT oder ScoreGDT eine aktuellere Version als die Installierte auf GitHub gefunden wird, erscheint ein Dialogfenster, ob das GDT-Tool beendet und der GDT-Tools Updater gestartet werden soll.
+Sobald über die Update-Abfrage eines der GDT-Tools GeriGDT, InrGDT, DosisGDT, SignoGDT oder ScoreGDT eine aktuellere Version als die installierte auf GitHub gefunden wird, erscheint ein Dialogfenster, ob das GDT-Tool beendet und der GDT-Tools Updater gestartet werden soll.
 
 _Beispiel ScoreGDT_
 
