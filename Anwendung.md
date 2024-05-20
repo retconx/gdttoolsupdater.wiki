@@ -1,5 +1,7 @@
 Sobald über die Update-Abfrage eines der GDT-Tools GeriGDT, InrGDT, DosisGDT, SignoGDT oder ScoreGDT eine aktuellere Version als die Installierte auf GitHub gefunden wird, erscheint ein Dialogfenster, ob das GDT-Tool beendet und der GDT-Tools Updater gestartet werden soll.
 
+_Beispiel ScoreGDT_
+
 ![updateVerfuegbar](https://github.com/retconx/gdttoolsupdater/assets/97043467/c88e1be1-8c78-4aab-8297-e09cfc3fdd85)
 
 Voraussetzung dafür ist, dass in den Allgemeinen Einstellungen der GDT-Tools unter _Updates_ der _Updater-Pfad_ (Pfad zur Programmdatei/zum App-Bundle: _gdttoolsupdater.exe_ (Windows), GdtToolsUpdater.app (MacOS) bzw. gdttoolsupdater (Linux)) eingetragen wird (siehe unter Allgemeine Einstellungen im jeweiligen GDT-Tool Wiki).
