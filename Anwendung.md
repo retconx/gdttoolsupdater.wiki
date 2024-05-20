@@ -1,2 +1,11 @@
-Der GDT-Tools Updater kann durch Aufruf der Programmdatei bzw. des App-Bundels gestartet jederzeit werden um einen Überblick über die derzeit installierten GDT-Tools-Versionen bzw. über zur Verfügung stehende Updates zu erhalten.
-<br />Alternativ kann der Updater direkt aus einem GDT-Tool gestartet werden, wenn durch die automatische Updateprüfung die Verfügbarkeit einer neuen Programmversion erkannt wurde.
+Sobald über die Update-Abfrage eines der GDT-Tools GeriGDT, InrGDT, DosisGDT, SignoGDT oder ScoreGDT eine aktuellere Version als die Installierte auf GitHub gefunden wird, erscheint ein Dialogfenster, ob der GDT-Tools Updater gestartet werden soll.
+
+![updateVerfuegbar](https://github.com/retconx/gdttoolsupdater/assets/97043467/c88e1be1-8c78-4aab-8297-e09cfc3fdd85)
+
+Voraussetzung dafür ist, dass in den Allgemeinen Einstellungen der GDT-Tools unter _Updates_ der _Updater-Pfad_ (Pfad zur Programmdatei/zum App-Bundle: _gdttoolsupdater.exe_ (Windows), GdtToolsUpdater.app (MacOS) bzw. gdttoolsupdater (Linux)) eingetragen wird (siehe unter Allgemeine Einstellungen im jeweiligen GDT-Tool Wiki).
+<br />Durch Verwendung des GDT-Tools Updaters wird der Update-Vorgang weitgehend automatisiert. Das bisher notwendige manuelle Herunterladen und Entpacken der Zipdatei sowie das Kopieren des entpackten Ordners in das Programmverzeichnis entfallen dadurch.
+
+Im Hauptfenster des Updaters werden die 
+![hauptfenster](https://github.com/retconx/gdttoolsupdater/assets/97043467/a34e98e6-c035-46f7-9174-6cd30e57f306)
+![updateErfolgreich](https://github.com/retconx/gdttoolsupdater/assets/97043467/461147ab-3b74-45f5-9afe-4daaef072ebe)
+
