@@ -7,3 +7,5 @@
 * [Anwendung](https://github.com/retconx/gdttoolsupdater/wiki/Anwendung)
 
 * [Technische Details](https://github.com/retconx/gdttoolsupdater/wiki/Technische-Details)
+
+* [Kosten](https://github.com/retconx/gdttoolsupdater/wiki/Kosten)
