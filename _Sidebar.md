@@ -3,3 +3,5 @@
 * [Home](https://github.com/retconx/gdttoolsupdater/wiki)
 
 * [Download und Einrichtung](https://github.com/retconx/gdttoolsupdater/wiki/Donwload-und-Einrichtung)
+
+* [Anwendung](https://github.com/retconx/gdttoolsupdater/wiki/Anwendung)
