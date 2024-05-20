@@ -7,9 +7,14 @@ _Beispiel ScoreGDT_
 Voraussetzung für die Nutzung des Updaters ist, dass in den Allgemeinen Einstellungen der GDT-Tools unter _Updates_ der Updater-Pfad (Pfad zur Programmdatei/zum App-Bundle: _gdttoolsupdater.exe_ (Windows), GdtToolsUpdater.app (MacOS) bzw. gdttoolsupdater (Linux)) eingetragen wird (siehe unter Allgemeine Einstellungen im jeweiligen GDT-Tool Wiki).
 <br />Durch Verwendung des GDT-Tools Updaters wird der Update-Vorgang weitgehend automatisiert. Das manuelle Herunterladen und Entpacken der Zip-Datei sowie das Kopieren des entpackten Ordners in das Programmverzeichnis entfallen dadurch.
 
-Im Hauptfenster des Updaters werden die installierte sowie die verfügbare aktuellere Version angezeigt. Das Programmverzeichnis (das Verzeichnis, in dem sich die Programmdatei des jeweiligen GDT-Tools befindet) kann gegebenenfalls angepasst werden. Durch Klick auf den Button _Update_ kann der Update-Vorgang gestartet werden. In der Statusleiste unten wird der Download-Fortschritt bzw. der aktuell durchgeführte Update-Schritt angezeigt.
+Im Hauptfenster des Updaters werden die installierte sowie die verfügbare aktuellere Version angezeigt. Das Programmverzeichnis (das Verzeichnis, in dem sich die Programmdatei des jeweiligen GDT-Tools befindet) kann gegebenenfalls angepasst werden.
 
 ![hauptfenster](https://github.com/retconx/gdttoolsupdater/assets/97043467/a34e98e6-c035-46f7-9174-6cd30e57f306)
+
+Durch Klick auf den Button _Update_ kann der Update-Vorgang gestartet werden. In der Statusleiste unten wird der Download-Fortschritt bzw. der aktuell durchgeführte Update-Schritt angezeigt.
+
+![updateFortschritt](https://github.com/retconx/gdttoolsupdater/assets/97043467/92910ce1-7738-4d97-b6ba-c5b67f6e8d2d)
+
 
 Nach erfolgreichem Update erscheint ein entsprechendes Dialogfenster, über das der Updater beendet und das GDT-Tool gestartet werden kann.
 
