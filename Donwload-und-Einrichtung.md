@@ -24,7 +24,7 @@ app.zip-Datei zum Entpacken doppelt anklicken. Das .app-Bundle kann in einen bel
 ## Linux
 1. Gegebenenfalls Abfrage der Prozessorarchitektur (ARM64 oder x86_64) z. B. mit dem Terminalbefehl "lscpu | grep -ie archit" 
 2. Je nach Prozessorarchitektur GdtToolsUpdater_ARM64.tar bzw. GdtToolsUpdater_x86_64.tar herunterladen und in einem beliebigen Verzeichnis entpacken.
-3. Der entpackte Ordner enthält die ausführbare Datei gdttoolsupdater, so dass kein Installationsprozess erforderlich ist.
+3. Der entpackte Ordner enthält die ausführbare Datei gdttoolsupdater.
 <br/>**Ein Installationsprozess ist nicht erforderlich.**
 
 # 3. Grundeinstellungen
