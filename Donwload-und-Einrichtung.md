@@ -22,7 +22,9 @@ app.zip-Datei zum Entpacken doppelt anklicken. Das .app-Bundle kann in einen bel
 <br />**Ein Installationsprozess ist nicht erforderlich.**
 
 ## Linux
-tar.xz-Datei in einen beliebigen Ordner entpacken. Aus diesem Ordner heraus kann GDT-Tools Updater als ausführbare Datei "gdttoolsupdater" gestartet werden.
+1. Gegebenenfalls Abfrage der Prozessorarchitektur (ARM64 oder x86_64) z. B. mit dem Terminalbefehl "lscpu | grep -ie archit" 
+2. Je nach Prozessorarchitektur GdtToolsUpdater_ARM64.tar bzw. GdtToolsUpdater_x86_64.tar herunterladen und in einem beliebigen Verzeichnis entpacken.
+3. Der entpackte Ordner enthält die ausführbare Datei gdttoolsupdater, so dass kein Installationsprozess erforderlich ist.
 <br/>**Ein Installationsprozess ist nicht erforderlich.**
 
 # 3. Grundeinstellungen
