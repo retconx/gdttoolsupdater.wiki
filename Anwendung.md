@@ -1,4 +1,4 @@
-Sobald über die Update-Abfrage eines der GDT-Tools GeriGDT, InrGDT, DosisGDT, SignoGDT, ScoreGDT oder InsuGDT eine aktuellere Version als die installierte auf GitHub gefunden wird, erscheint ein Dialogfenster, über das das GDT-Tool beendet und der GDT-Tools Updater geladen werden kann. Bitte beachten Sie, dass für ein Update von InsuGDT mindestens die Version 1.1.0 des GdtTools-Updaters erforderlich ist.
+Sobald über die Update-Abfrage eines der GDT-Tools GeriGDT, InrGDT, DosisGDT, SignoGDT, ScoreGDT oder InsuGDT eine aktuellere Version als die installierte auf GitHub gefunden wird, erscheint ein Dialogfenster, über das das GDT-Tool beendet und der GDT-Tools Updater geladen werden kann. Bitte beachten Sie, dass für ein Update von InsuGDT mindestens die Version 1.1.0 des GDT-Tools Updaters erforderlich ist.
 
 _Beispiel mit ScoreGDT:_
 
